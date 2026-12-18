@@ -1,0 +1,34 @@
+07225b0b741f55e045f5a1b22d92988fb74c4125a426db084e38ceaebe9eecc2  sixpoint.py
+Five-sets: 1104 gluing counts: Counter({'twelve': 10128, 'thirteen': 9922, 'classes12': 6255, 'bases': 6}) orbits: 9877
+After repeat test: 6263
+Progress Adjacent 0 1 Counter({2: 2})
+Progress Adjacent 500 387 Counter({1: 1055, 2: 573, 3: 81})
+Progress Adjacent 1000 786 Counter({1: 2456, 2: 1126, 3: 103})
+Progress Adjacent 1500 1187 Counter({1: 3528, 2: 1713, 3: 125})
+Progress Adjacent 2000 1542 Counter({1: 4363, 2: 2331, 3: 146, 4: 1})
+Progress Adjacent 2500 1940 Counter({1: 5833, 2: 2801, 3: 177, 4: 1})
+Progress Adjacent 3000 2345 Counter({1: 7420, 2: 3278, 3: 206, 4: 1})
+Progress Adjacent 3500 2731 Counter({1: 8945, 2: 3710, 3: 227, 4: 1})
+Progress Adjacent 4000 3111 Counter({1: 10437, 2: 4149, 3: 271, 4: 3})
+Progress Adjacent 4500 3507 Counter({1: 11551, 2: 4745, 3: 305, 4: 3})
+Progress Adjacent 5000 3893 Counter({1: 12749, 2: 5315, 3: 356, 4: 5})
+Progress Adjacent 5500 4290 Counter({1: 14219, 2: 5895, 3: 371, 4: 5})
+Progress Adjacent 6000 4681 Counter({1: 15588, 2: 6450, 3: 418, 4: 5})
+Adjacent part 0 of 1 active orbits 4889
+Excluded branches by dimension: {1: 15602, 2: 6902, 3: 522, 4: 5}
+Disjoint gluing counts: Counter({2: 14850, 'base': 12904, 3: 12378, 1: 12297, 0: 6550, 4: 5178}) orbits: 5138
+Progress Disjoint 0 0 Counter()
+Progress Disjoint 500 412 Counter({2: 974, 1: 739, 3: 77})
+Progress Disjoint 1000 831 Counter({1: 2172, 2: 1804, 3: 141})
+Progress Disjoint 1500 1222 Counter({1: 4155, 2: 2299, 3: 184, 4: 2})
+Progress Disjoint 2000 1621 Counter({1: 5714, 2: 2840, 3: 218, 4: 3})
+Progress Disjoint 2500 2027 Counter({1: 7722, 2: 3369, 3: 253, 4: 3})
+Progress Disjoint 3000 2425 Counter({1: 9616, 2: 3901, 3: 285, 4: 3})
+Progress Disjoint 3500 2838 Counter({1: 11694, 2: 4252, 3: 300, 4: 3})
+Progress Disjoint 4000 3214 Counter({1: 12764, 2: 4820, 3: 337, 4: 4})
+Progress Disjoint 4500 3609 Counter({1: 14602, 2: 5221, 3: 361, 4: 4})
+Progress Disjoint 5000 4007 Counter({1: 15814, 2: 5694, 3: 493, 4: 5})
+Disjoint part 0 of 1 active orbits 4117
+Excluded branches by dimension: {1: 16257, 2: 5841, 3: 504, 4: 5}
+PASS: 45638 branches in the requested range.
+Peak RSS 54204 KiB elapsed 1341.92 s exit 0

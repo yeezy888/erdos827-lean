@@ -1,0 +1,25 @@
+184829bfcac64d23a945a69ef56e1d5fa75badde4de4181cd618d2ec4c83434a  arithmetic.py
+cd2f9bd79a451ff25708664ffede27d2861a6f3d1dbba76f7c3e1d2fc580dcc0  local.py
+47877bf45eb2e0ffdd26d76a094d3b013937ebc2d95ca9fd2bc2544d0f858feb  seven.py
+python3 arithmetic.py
+Graphs by number of universal vertices, k=0..3: [27449, 4608, 570, 20]
+Parity correction verified.
+Local inequalities verified: 5940 triples (p,d,u).
+Guaranteed rainbow five-sets: 9417 of 4187106
+If no rainbow five-set at n=56, U <= 3392 and at least 692 edges have >=26 pairs.
+python3 local.py
+labels (-35, -131, 69, -75, 121, -71) Jacobian 1327104 minimum absolute sum 4
+regular, special (lines, intersections, max on single line, max at intersection), infinity
+((105, 4210, 3, 10), (222, 19861, 4, 9), 6)
+PASS: none of the three cases can cover all 15 supports.
+python3 seven.py
+----------------++++-----++++++++++ 16
+---------------+++++-----++++++++++ 1743
+---------------+++++----+++++++++++ 69
+-------------+++++++---++++++++++++ 29
+---------+-----+++++-----++++++++++ 40
+---------+----++++++---++++++++++++ 74
+---------+---+++++++---++++++++++++ 1023
+--------++---+++++++---++++++++++++ 18
+Sign words, active words, patterns with and without signs: 352 8 3012 3012
+PASS: all remaining patterns imply a positive sum equal to zero.

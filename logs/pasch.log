@@ -1,0 +1,4 @@
+Dyadic scale 2^640, ratios 7/5, 3/2, 7/4.
+Full degrees certified: 1458
+Coprime pairs certified: 19683
+PASS: all iterated resultants are nonzero at the test parameter.

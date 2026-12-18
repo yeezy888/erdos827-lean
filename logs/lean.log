@@ -1,0 +1,10 @@
+f95b71651d7aece7e4664823bd8205e2d1b25a0887104f9a40924e2171219fb0  Erdos827.lean
+cd4186fe9ed2e776d3825d4e2a946578e9c639b167e5210c2e7949660789ef79  check.sh
+Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+Compiling Erdos827.lean with --trust=0
+'Erdos827.rainbow58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos827.Plane.plane58' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom reports checked for both main declarations.
+replaying Erdos827
+PASS: Lean verification of the 58-point bound.
+Peak sampled RSS 1949112 KiB

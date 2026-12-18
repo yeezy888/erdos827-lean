@@ -1,0 +1,11 @@
+a07f4f6f1a5f2d5170cd531d542ab747468ed9d416af9e2aef59c10d4d20c922  convex.cpp
+n p candidates filtered tested surviving
+5 0 16 16 16 5
+6 0 74 74 74 34
+7 0 258 258 258 208
+8 0 1350 1350 1350 282
+9 3 11872 11872 11872 0
+8 3 13992 13992 13992 1615
+9 4 28932 5701 5701 0
+PASS: no avoiding configuration.
+Peak RSS 12936 KiB elapsed 314.90 s exit 0

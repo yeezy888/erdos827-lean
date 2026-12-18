@@ -1,0 +1,42 @@
+cff-version: "1.2.0"
+message: "Please cite this software when using the code and the companion preprint for the mathematical results."
+type: software
+title: "Five points with distinct triangle circumradii — Lean proof and finite checks"
+version: "1.0.0"
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/yeezy888/erdos827-lean"
+authors:
+  - family-names: Ye
+    given-names: Zi
+    orcid: "https://orcid.org/0009-0005-2698-2932"
+    affiliation: "Shanghai Advanced Institute of Finance, Shanghai Jiao Tong University"
+  - family-names: Tao
+    given-names: Weiqi
+    orcid: "https://orcid.org/0009-0002-1121-4015"
+    affiliation: "Shanghai Center for Mathematical Sciences, Fudan University"
+abstract: >-
+  A Lean proof that 58 points in general position suffice in the five-point
+  case of Erdős Problem 827. Separate Python and C++ checks support the
+  57-point bound, a convex-position bound of 22 and results on extensions
+  of rectangular-hyperbola configurations.
+keywords:
+  - discrete geometry
+  - circumradius
+  - rainbow sets
+  - Lean 4
+  - computer-assisted proof
+references:
+  - type: article
+    status: preprint
+    title: "Five points with distinct triangle circumradii"
+    authors:
+      - family-names: Ye
+        given-names: Zi
+        orcid: "https://orcid.org/0009-0005-2698-2932"
+      - family-names: Tao
+        given-names: Weiqi
+        orcid: "https://orcid.org/0009-0002-1121-4015"
+    year: 2026
+    doi: "10.5281/zenodo.25382661"
+    url: "https://doi.org/10.5281/zenodo.25382661"
